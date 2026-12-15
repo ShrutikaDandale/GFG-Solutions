@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/ShrutikaDandale/GFG-Solutions/tree/master/LeetCode/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/ShrutikaDandale/GFG-Solutions/tree/master/LeetCode/0053-maximum-subarray) |
 ## Divide and Conquer
 |  |
@@ -12,5 +13,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/ShrutikaDandale/GFG-Solutions/tree/master/LeetCode/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/ShrutikaDandale/GFG-Solutions/tree/master/LeetCode/0053-maximum-subarray) |
+## Two Pointers
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/ShrutikaDandale/GFG-Solutions/tree/master/LeetCode/0042-trapping-rain-water) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/ShrutikaDandale/GFG-Solutions/tree/master/LeetCode/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/ShrutikaDandale/GFG-Solutions/tree/master/LeetCode/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
